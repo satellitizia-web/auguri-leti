@@ -1,0 +1,177 @@
+```css
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #f7f7f2;
+  --text: #252720;
+  --muted: #898b80;
+  --line: #dedfd6;
+  --accent: #a0a58d;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  width: min(100% - 48px, 580px);
+  margin: 0 auto;
+  padding: 100px 0 48px;
+}
+
+/* HEADER */
+
+header {
+  margin-bottom: 64px;
+}
+
+.overline,
+.section-label,
+.timestamp,
+footer {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+h1 {
+  font-size: clamp(32px, 8vw, 52px);
+  font-weight: 500;
+  letter-spacing: -0.08em;
+  line-height: 1.1;
+  margin: 24px 0 16px;
+}
+
+.intro {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* POSITION */
+
+.position {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 24px 0;
+}
+
+.section-label {
+  margin-bottom: 28px;
+}
+
+.coordinate {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.coordinate span {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+
+.coordinate strong {
+  font-size: 13px;
+  font-weight: 500;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.status {
+  margin-top: 20px;
+  font-size: 11px;
+  color: var(--accent);
+}
+
+.timestamp {
+  margin-top: 8px;
+  font-size: 9px;
+}
+
+button {
+  margin-top: 28px;
+  padding: 11px 16px;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+button:hover {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+
+/* QUOTE */
+
+blockquote {
+  margin: 64px 0;
+  max-width: 440px;
+  font-size: clamp(16px, 3vw, 20px);
+  line-height: 1.7;
+  letter-spacing: -0.04em;
+  font-weight: 400;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  font-size: 9px;
+  line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  main {
+    width: calc(100% - 40px);
+    padding-top: 64px;
+  }
+
+  header {
+    margin-bottom: 48px;
+  }
+
+  .coordinate {
+    gap: 8px;
+  }
+
+  .coordinate span {
+    font-size: 9px;
+  }
+
+  .coordinate strong {
+    font-size: 11px;
+  }
+
+  blockquote {
+    margin: 48px 0;
+  }
+}
+```

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f2">
+  <title>39 Laetitia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="overline">PICCOLO SISTEMA SOLARE · N. 039</p>
+      <h1>39 LAETITIA</h1>
+      <p class="intro">Piccolo punto nello spazio, da qualche parte anche lui.</p>
+    </header>
+
+    <section class="position" aria-live="polite">
+      <p class="section-label">DOVE SI TROVA ADESSO</p>
+      <div class="coordinate">
+        <span>ASCENSIONE RETTA</span>
+        <strong id="ra">—</strong>
+      </div>
+      <div class="coordinate">
+        <span>DECLINAZIONE</span>
+        <strong id="dec">—</strong>
+      </div>
+      <div class="coordinate">
+        <span>DISTANZA DALLA TERRA</span>
+        <strong id="earth-distance">—</strong>
+      </div>
+      <div class="coordinate">
+        <span>DISTANZA DAL SOLE</span>
+        <strong id="sun-distance">—</strong>
+      </div>
+      <p id="status" class="status">Calcolo della posizione…</p>
+      <p class="timestamp">ULTIMO CALCOLO · <span id="time">—</span></p>
+      <button id="refresh" type="button">AGGIORNA ↻</button>
+    </section>
+
+    <blockquote>
+      Quando sarai un po' persa potrai venire su questo sito che ti dirà dove stai satellitando
+    </blockquote>
+
+    <footer>
+      POSIZIONE APPROSSIMATIVA · MODELLO ORBITALE SEMPLIFICATO<br>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
