@@ -188,8 +188,7 @@ Object.assign(satellite.style, {
 
 document.body.appendChild(satellite);
 
-// Movement settings
-const duration = 30000; // 30 seconds
+const duration = 25000; // 30 seconds
 
 function animateSatellite(timestamp) {
   if (!animateSatellite.start) {
@@ -198,14 +197,11 @@ function animateSatellite(timestamp) {
 
   const progress = ((timestamp - animateSatellite.start) % duration) / duration;
 
-  // Move from left to right
   const x = progress * (window.innerWidth + satellite.offsetWidth)
     - satellite.offsetWidth;
 
-  // Gentle floating motion
   const y = Math.sin(progress * Math.PI * 4) * 12;
 
-  // Slight rotation
   const rotation = Math.sin(progress * Math.PI * 4) * 5;
 
   satellite.style.transform =
